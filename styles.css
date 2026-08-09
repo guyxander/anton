@@ -103,6 +103,10 @@ h1 span { background: linear-gradient(135deg, var(--brand), var(--brand-2)); -we
 .art-chow { background: linear-gradient(145deg, #ff8a00, #ff4d4d); color: white; }
 .art-cat { background: linear-gradient(145deg, #5b4bdb, #8c6cff); color: white; }
 .art-korex { background: linear-gradient(145deg, #12b76a, #047857); color: white; }
+.art-nadbooks { background: linear-gradient(145deg, #f97352, #a83a32); color: white; }
+.art-gramapp { background: linear-gradient(145deg, #d9ff43, #80b918); color: #101828; }
+.art-mahadum { background: linear-gradient(145deg, #ff8b3d, #7c3aed); color: white; }
+.art-arcane { background: linear-gradient(145deg, #ef233c, #7f1d1d); color: white; }
 .timeline { border-top: 1px solid var(--line); }
 .timeline-item { display: grid; grid-template-columns: 220px 1fr; gap: 42px; padding: 34px 0; border-bottom: 1px solid var(--line); }
 .timeline-date { color: var(--muted); font-weight: 700; }
