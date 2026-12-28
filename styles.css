@@ -94,6 +94,17 @@ h1 span { background: linear-gradient(135deg, var(--brand), var(--brand-2)); -we
 .text-link span { color: var(--brand); }
 .project-art { position: absolute; right: -34px; top: 46px; width: 220px; height: 220px; border-radius: 52px; transform: rotate(9deg); display: grid; place-items: center; overflow: hidden; opacity: .95; }
 .project-art > span { font: 800 46px Manrope, sans-serif; }
+.project-card:not(.project-featured) .project-art {
+  position: relative;
+  inset: auto;
+  order: -1;
+  align-self: flex-end;
+  width: 136px;
+  height: 136px;
+  margin: 20px -44px 14px 0;
+  border-radius: 34px;
+}
+.project-card:not(.project-featured) .project-art > span { font-size: 36px; }
 .project-featured .project-art { position: relative; inset: auto; width: 100%; height: 330px; transform: none; border-radius: 28px; }
 .art-hazi { background: linear-gradient(145deg, #14b8a6, #0f766e); color: white; }
 .art-hazi > span { font-size: 64px; letter-spacing: -.08em; z-index: 2; }
@@ -107,6 +118,13 @@ h1 span { background: linear-gradient(135deg, var(--brand), var(--brand-2)); -we
 .art-gramapp { background: linear-gradient(145deg, #d9ff43, #80b918); color: #101828; }
 .art-mahadum { background: linear-gradient(145deg, #ff8b3d, #7c3aed); color: white; }
 .art-arcane { background: linear-gradient(145deg, #ef233c, #7f1d1d); color: white; }
+.art-toast { background: linear-gradient(145deg, T, #e97022); color: white; }
+.art-ajoko { background: linear-gradient(145deg, A, #148d74); color: white; }
+.art-anglify { background: linear-gradient(145deg, A, #277159); color: white; }
+.art-lumen { background: linear-gradient(145deg, L, #a56739); color: white; }
+.art-naijalife { background: linear-gradient(145deg, NL, #13a66b); color: white; }
+.art-ozinet { background: linear-gradient(145deg, O, #138bbb); color: white; }
+.art-lagos { background: linear-gradient(145deg, LD, #497c39); color: white; }
 .timeline { border-top: 1px solid var(--line); }
 .timeline-item { display: grid; grid-template-columns: 220px 1fr; gap: 42px; padding: 34px 0; border-bottom: 1px solid var(--line); }
 .timeline-date { color: var(--muted); font-weight: 700; }
